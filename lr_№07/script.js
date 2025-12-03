@@ -37,6 +37,18 @@ function getAnswer()
 
         return;
     }
+    else if (question[question.length - 1] !== "?")
+	{
+		input.value = "";
+		input.placeholder = "Яке питання без знаку питання?";
+
+        setTimeout(() =>
+        {
+            input.placeholder = "Задайте питання";
+        }, 1500);
+
+        return;
+	}
 
     let randomIndex = Math.floor(Math.random() * answers.length);
     let randomAnswer = answers[randomIndex];
