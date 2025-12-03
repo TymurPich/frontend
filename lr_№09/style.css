@@ -1,0 +1,121 @@
+body 
+{
+    font-family: "Arial";
+    background-color: #f4f4f4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.game_container 
+{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    max-width: 700px;
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    border: 2px solid black;
+}
+
+.player_column 
+{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 150px;
+}
+
+h2 
+{
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.score_box 
+{
+    background-color: #00AEEF;
+    color: white;
+    width: 100%;
+    padding: 8px 0;
+    text-align: center;
+    font-weight: bold;
+    border-radius: 5px;
+    margin-bottom: 20px;
+    border: 2px solid black;
+}
+
+.card_placeholder 
+{
+    width: 100px;
+    height: 140px;
+    border: 2px dashed #ccc;
+    border-radius: 10px;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+    .card_placeholder img 
+    {
+        width: 100vh;
+        height: 100%;
+        image-rendering: pixelated;
+    }
+
+.center_column 
+{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+#roundCounter 
+{
+    font-style: italic;
+    color: #555;
+    margin-bottom: 15px;
+}
+
+button 
+{
+    background-color: #00FF00;
+    padding: 12px 30px;
+    font-size: 18px;
+    font-weight: bold;
+    color: black;
+    border-radius: 5px;
+}
+
+    button:active 
+    {
+        transform: translateY(4px);
+    }
+
+#message 
+{
+    margin-top: 15px;
+    font-size: 14px;
+    color: #333;
+    max-width: 150px;
+}
+
+@media (max-width: 600px) 
+{
+    .game_container 
+    {
+        flex-direction: column;
+    }
+
+    .center_column 
+    {
+        margin: 20px 0;
+        order: 1;
+    }
+}

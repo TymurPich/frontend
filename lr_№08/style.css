@@ -1,0 +1,109 @@
+body 
+{
+    font-family: "Arial";
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f0f0f0;
+}
+
+.game_container 
+{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 100%;
+    max-width: 800px;
+    padding: 20px;
+    background-color: white;
+    border-radius: 15px;
+    border: 2px solid black;
+}
+
+.player_column 
+{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 150px;
+}
+
+h2 
+{
+    margin-bottom: 10px;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.score_box 
+{
+    background-color: #00AEEF;
+    color: black;
+    width: 100%;
+    padding: 10px;
+    text-align: center;
+    font-weight: bold;
+    font-size: 24px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+
+.number 
+{
+    width: 100px;
+    height: 100px;
+    background-color: #FFFF00;
+    border: 3px solid black;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 40px;
+    font-weight: bold;
+    color: black;
+}
+
+.center_column 
+{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+}
+
+button 
+{
+    background-color: #00FF00;
+    padding: 15px 30px;
+    font-size: 20px;
+    font-weight: bold;
+    color: black;
+    border-radius: 5px;
+    transition: transform 0.1s;
+}
+    button:active 
+    {
+        transform: scale(0.95);
+    }
+
+#message 
+{
+    margin-top: 20px;
+    color: #555;
+    font-size: 14px;
+    text-align: center;
+}
+
+@media (max-width: 600px) 
+{
+    .game-container 
+    {
+        flex-direction: column;
+    }
+
+    .center-column {
+        margin: 20px 0;
+        order: 1;
+    }
+}
